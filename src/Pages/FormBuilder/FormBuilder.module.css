@@ -1,0 +1,36 @@
+.inputFieldsContainer {
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin: 24px auto;
+  margin-left: 24px;
+}
+.inputField {
+  width: 100%;
+  background-color: white;
+  height: 200px;
+  border-radius: 12px;
+}
+.saveButton {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.formTitle {
+  background-color: white;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin: 24px auto;
+  margin-left: 24px;
+  padding: 24px;
+}
+.saveSortingButton {
+  margin: 24px;
+  display: flex;
+  justify-content: flex-end;
+}

@@ -1,0 +1,96 @@
+.paginationContainer {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  font-size: 24px;
+}
+
+.singleResponse {
+  background-color: rgb(239, 236, 236);
+  padding: 12px;
+  margin-bottom: 12px;
+  margin-top: 12px;
+
+  border-radius: 6px;
+}
+
+.paginationContainer > * {
+  user-select: none;
+}
+
+.paginationArrowButtons:hover {
+  background-color: rgb(229, 227, 227);
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.paginationArrowButtonsDisabled {
+  color: rgb(197, 195, 195);
+}
+
+.paginationArrowButtonsDisabled:hover {
+  cursor: not-allowed;
+}
+
+.radioItem {
+  display: flex;
+  align-items: center;
+}
+
+.radioItemsListContainer {
+  display: flex;
+}
+
+.radioItemsListContainer > :first-child {
+  display: flex;
+  flex-direction: column;
+  border: 3px solid red;
+  flex-grow: 1;
+}
+
+.radioItemsListContainer > :nth-child(2) {
+  border: 3px solid red;
+}
+
+.radioItemsListContainer > :nth-child(2):hover {
+  cursor: pointer;
+}
+
+.radioItem span {
+  margin-bottom: 4px;
+  margin-left: 4px;
+}
+
+.radopBoxContainer {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px;
+}
+
+.radopBoxContainer > :last-child {
+  transform: translateY(2px);
+}
+.responses {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px;
+}
+.checkBoxAnswer {
+  display: flex;
+  align-items: center;
+  color: white;
+  font-weight: bold;
+  padding: 2px;
+  border-radius: 4px;
+  background-color: rgb(128, 128, 128);
+}
+
+.responseLink {
+  color: teal;
+  font-weight: bold;
+}
+.responseLink:hover {
+  cursor: pointer;
+}

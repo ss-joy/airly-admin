@@ -1,0 +1,31 @@
+.toogleContainer {
+  width: 38px;
+  height: 18px;
+  background-color: rgb(90, 83, 83);
+  border-radius: 12px;
+  position: relative;
+}
+
+.toogleContainer > * {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+
+  position: absolute;
+  top: 50%;
+  transition: all 0.3s ease;
+}
+
+.toogleBallOff {
+  background-color: white;
+
+  left: 2px;
+  transform: translateY(-50%);
+}
+
+.toogleBallOn {
+  background-color: rgb(142, 227, 116);
+
+  left: 100%;
+  transform: translate(calc(-100% - 2px), -50%);
+}

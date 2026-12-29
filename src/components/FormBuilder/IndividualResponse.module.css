@@ -1,0 +1,96 @@
+.mainContainer {
+  margin: 24px;
+  padding: 24px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  padding: 24px;
+  border-radius: 12px;
+}
+
+.paginationContainer {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  font-size: 24px;
+}
+
+.paginationContainer > * {
+  user-select: none;
+}
+
+.paginationArrowButtons:hover {
+  background-color: rgb(229, 227, 227);
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.paginationArrowButtonsDisabled {
+  color: rgb(197, 195, 195);
+}
+
+.paginationArrowButtonsDisabled:hover {
+  cursor: not-allowed;
+}
+
+.actionBarContainer {
+  display: flex;
+  gap: 24px;
+}
+
+.actionBarIcon {
+  width: 40px;
+  height: 30px;
+}
+.actionBarIcon:hover {
+  cursor: pointer;
+}
+
+.individualResponse {
+  background-color: white;
+
+  padding: 24px;
+  border-radius: 12px;
+}
+.reponseHeader {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.radopBoxContainer {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px;
+}
+.singleReponse {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  padding: 4px 0px;
+}
+.checkBoxAnswer {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: white;
+  font-weight: bold;
+}
+
+.options {
+  background-color: rgb(128, 128, 128);
+  padding: 2px;
+  border-radius: 4px;
+}
+.responseLink {
+  color: teal;
+  font-weight: bold;
+}
+.responseLink:hover {
+  cursor: pointer;
+}

@@ -1,0 +1,46 @@
+.radioOptionsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.radioOptionsContainer input {
+  border: 0;
+}
+
+.radioOptionsContainer input:focus {
+  border: 0;
+  border-bottom: 1px solid black;
+}
+
+.radioOptionsContainer input:focus {
+  border: 0;
+  outline: 0;
+  border-bottom: 1px solid rgb(43, 147, 227);
+}
+
+.radioOption {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.radioDeleteButton {
+  margin-left: auto;
+}
+
+.radioDeleteButton:hover {
+  background-color: rgb(209, 205, 205);
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.radioOptionAdd {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.radioOptionAdd:hover {
+  cursor: pointer;
+}

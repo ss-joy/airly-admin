@@ -1,0 +1,36 @@
+.formResponses {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  border-radius: 12px;
+  padding: 24px;
+}
+.formResponse {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  background-color: white;
+  border-radius: 12px;
+  padding: 24px;
+}
+.singleReponse {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  padding: 4px 0px;
+}
+
+.options {
+  background-color: slategray;
+  border-radius: 4px;
+  color: white;
+  font-weight: bold;
+  padding: 0px 4px;
+}
+.responseLink {
+  color: teal;
+  font-weight: bold;
+}
+.responseLink:hover {
+  cursor: pointer;
+}

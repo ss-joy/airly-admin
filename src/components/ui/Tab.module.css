@@ -1,0 +1,40 @@
+.tabContainer {
+  display: flex;
+  width: 98%;
+  margin: 24px;
+  gap: 24px;
+  user-select: none;
+}
+
+.tabItem {
+  flex-grow: 1;
+
+  padding: 12px;
+  border: 2px solid black;
+  text-align: center;
+}
+
+.tabItem:hover {
+  cursor: pointer;
+}
+
+.tabItemActive {
+  /* width: 100%; */
+  flex-grow: 1;
+  padding: 12px;
+  border: 2px solid black;
+  text-align: center;
+
+  background-color: black;
+  color: white;
+}
+
+.tabItemActive:hover {
+  cursor: pointer;
+  background-color: rgb(48, 47, 47);
+}
+
+.optionalText {
+  border-radius: 50%;
+  padding: 12px;
+}
